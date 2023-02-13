@@ -69,21 +69,35 @@ Welcome to the my Tech Journal Repo for all my classes.
 
 </details>
 
-## Personal Projects
-
 <details>
-  <summary>Homelab</summary>
+  <summary>SEC-335</summary>
 
 ## Overview:
 * 
+
+## Week 1:
 
 </details>
 
+
 <details>
-  <summary>Automated Backups</summary>
+  <summary>SEC-350</summary>
 
 ## Overview:
 * 
+
+## Week 1:
+
+</details>
+
+
+<details>
+  <summary>SEC-480</summary>
+
+## Overview:
+* 
+
+## Week 1:
 
 </details>
 
